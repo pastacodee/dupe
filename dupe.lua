@@ -399,7 +399,7 @@ task.spawn(function()
 
     if not ok or type(factory) ~= "function" then
         warn("[CHOCOLA] load failed: " .. tostring(factory))
-        getgenv().Chocola_LoaderRunning = false
+        getgenv().Chocola_LoaderRunning = true
         return
     end
 
